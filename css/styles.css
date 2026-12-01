@@ -1,0 +1,201 @@
+/* Cole Contestabile - Personal Portfolio
+   Palette: navy #0b1626 / #14213a, accent blue #1c6f9c (bright #2a8fc4 for decoration only) */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #eef1f6;
+    color: #333333;
+    line-height: 1.6;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: #ffffff;
+    color: #14213a;
+    padding: 10px 15px;
+    z-index: 10;
+}
+.skip-link:focus { left: 0; }
+
+a { color: #155a80; }
+a:focus-visible, .btn:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
+
+header {
+    background-color: #0b1626;
+    text-align: center;
+}
+
+header img {
+    display: block;
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    margin: 0 auto;
+}
+
+nav {
+    background-color: #14213a;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #d5deec;
+    text-decoration: none;
+    padding: 15px 18px;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+nav a:hover {
+    background-color: #1c6f9c;
+    color: #ffffff;
+}
+
+nav a.current {
+    color: #ffffff;
+    border-bottom: 3px solid #2a8fc4;
+}
+
+main {
+    background-color: white;
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 35px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #14213a;
+    font-size: 26px;
+    line-height: 1.3;
+    margin: 0 0 5px 0;
+}
+
+.tagline {
+    color: #155a80;
+    font-weight: bold;
+    margin-top: 0;
+}
+
+h2 {
+    color: #14213a;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    border-bottom: 3px solid #2a8fc4;
+    padding-bottom: 8px;
+    margin-top: 35px;
+    font-size: 22px;
+}
+
+main > h2:first-child { margin-top: 0; }
+
+h3 {
+    color: #155a80;
+    margin-bottom: 5px;
+}
+
+p, li { font-size: 17px; }
+
+.profile-pic {
+    width: 250px;
+    height: auto;
+    float: right;
+    margin: 0 0 20px 25px;
+    border: 4px solid #2a8fc4;
+    border-radius: 8px;
+}
+
+.clear { clear: both; }
+
+.commercial {
+    background: #f3f7fb;
+    border-left: 5px solid #2a8fc4;
+    padding: 5px 20px;
+    border-radius: 4px;
+}
+
+.two-column {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 30px;
+    padding-left: 20px;
+}
+
+dt { font-weight: bold; margin-top: 15px; }
+dd { margin-left: 20px; color: #4a4a4a; }
+
+/* Evidence / artifact cards */
+.artifact {
+    border: 1px solid #d6dde8;
+    border-top: 4px solid #2a8fc4;
+    border-radius: 6px;
+    padding: 5px 22px 15px 22px;
+    margin: 22px 0;
+    background: #fbfcfe;
+}
+.artifact h3 { margin-top: 15px; }
+.artifact dl { margin: 0; }
+.artifact dt { margin-top: 10px; color: #14213a; }
+.artifact dd { margin-left: 0; color: #333333; }
+
+.btn {
+    display: inline-block;
+    background-color: #155a80;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin: 5px 10px 5px 0;
+    font-size: 16px;
+}
+.btn:hover { background-color: #14213a; }
+
+.name-card { max-width: 100%; height: auto; border: 1px solid #cfd6e2; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.15); }
+
+/* Viewable resume */
+.resume h3 { margin-bottom: 0; }
+.resume .meta { margin: 0 0 5px 0; color: #4a4a4a; font-size: 15px; }
+.resume ul { margin-top: 5px; }
+
+.video iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: none;
+}
+
+.credit { font-size: 14px; color: #555555; }
+
+footer {
+    background-color: #14213a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+footer p { font-size: 15px; margin: 0; }
+footer a { color: white; }
+
+@media (max-width: 700px) {
+    main { margin: 15px 10px; padding: 20px; }
+    nav a { padding: 12px 12px; font-size: 14px; }
+    .two-column { grid-template-columns: 1fr; padding-left: 20px; }
+    .profile-pic { float: none; display: block; margin: 0 auto 20px auto; width: 70%; max-width: 280px; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 19px; letter-spacing: 0.08em; }
+}
+
+/* Internship log table */
+table.log { width: 100%; border-collapse: collapse; margin: 10px 0 20px 0; }
+table.log caption { text-align: left; padding-bottom: 6px; }
+table.log th, table.log td { border: 1px solid #d6dde8; padding: 8px 12px; text-align: left; vertical-align: top; font-size: 16px; }
+table.log th { background: #14213a; color: #ffffff; }
+table.log td:first-child { white-space: nowrap; font-weight: bold; width: 70px; }
+table.log tbody tr:nth-child(even) { background: #f3f7fb; }
